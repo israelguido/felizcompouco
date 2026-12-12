@@ -52,7 +52,4 @@
 		</fields>
 	</config>
 	
-	<updateservers>
-	   <server type="collection">http://smartaddons.com/update_server/products.xml</server>
-	</updateservers>
 </extension>

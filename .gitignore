@@ -5,8 +5,9 @@
 .warden/
 
 # Migração / dumps (SQL, logs, zips)
+# Só dumps são ignorados: os .sql do core e das extensões precisam ir para o repo
 migrations/
-*.sql
+/sql/
 *.sql.gz
 
 # Configuração do site (credenciais do banco)
